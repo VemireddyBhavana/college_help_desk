@@ -3,6 +3,6 @@ import app from "./app.js";
 const wrapped = serverless(app);
 
 export const handler = async (event, context) => {
-    context.callbackWaitsforEmptyEventLoop = false;
+    context.callbackWaitsForEmptyEventLoop = false;
     return wrapped(event, context);
 };
